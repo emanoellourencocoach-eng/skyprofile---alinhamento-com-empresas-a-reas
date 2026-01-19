@@ -1,0 +1,14 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+[[redirects]]
+  from = "/Relatorio/*"
+  to = "/Relatorio/index.html"
+  status = 200
+
+# Handle SPA routing for the root
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
